@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Entornos virtuales
+venv/
+ENV/
+env/
+.venv/
+
+# Base de datos y datos de usuario
+*.db
+*.sqlite
+*.sqlite3
+notes.db
+
+# Archivos adjuntos
+attachments/
+test_files/
+
+# AppImage
+*.AppImage
+appimagetool-x86_64.AppImage
+appimage_build/
+squashfs-root/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Archivos de prueba
+create_test_files.sh
+download_test_files.sh
+download_test_files.py
+test_video*.mp4
+test_audio*.mp3
+
+# Imágenes temporales (excepto iconos)
+*.png
+*.jpg
+*.jpeg
+*.gif
+!betnote.svg
+!appimage_build/betnote.svg
+!appimage_build/usr/share/icons/hicolor/256x256/apps/betnote.svg
+
+# Logs
+*.log
